@@ -54,12 +54,17 @@ search on wiki
 ```
 !se
 ```
-list all sound effects
+list all available sound effects
 
 ```
 !se self
 ```
 list self defined sound effects
+
+```
+!se name
+```
+play the specified sound effect by name.
 
 ```
 !se login link start end
