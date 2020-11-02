@@ -26,6 +26,11 @@ list all the videos in the play queue.
 show the current playing song.
 
 ```
+!yt next or cut
+```
+play next song right away.
+
+```
 !playlist
 ```
 show current playlist
