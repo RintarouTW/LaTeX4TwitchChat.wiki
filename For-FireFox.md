@@ -1,8 +1,12 @@
 ## Installation
 
-Debug Add-ons
+Add-ons > Debug Add-ons > Load Temporary Component > Choose manifest.json
 
 ### How to prevent installation after closed Firefox.
+
+Firefox release version will remove the temporary loaded extensions after you closed FireFox application.
+
+Install the developer edition of FireFox instead, it would reserve the temporary loaded extensions.
 
 ### Issues functions not working like Chrome
 
