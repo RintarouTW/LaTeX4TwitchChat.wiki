@@ -1,7 +1,7 @@
 
 # Local Test
 
-```
+```bash
 source .env
 npm start
 npm test / node test.js
@@ -12,7 +12,7 @@ npm test / node test.js
 or node test.js (parallel tests)
 
 # Test Server
-```
+```bash
 source .env
 npm test / node test.js
 ```
