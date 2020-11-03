@@ -8,4 +8,4 @@ Welcome to the LaTeX4TwitchChat wiki!
 
 ## Dev Commands
 
-- [Server Test Commands](./Test-Commands)
+- [Server Test Commands](./Server-Test-Commands)
