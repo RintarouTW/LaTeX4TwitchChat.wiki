@@ -4,13 +4,13 @@ Add-ons > Debug Add-ons > Load Temporary Component > Choose manifest.json
 
 ### How to prevent installation after closed Firefox.
 
-Firefox release version will remove the temporary loaded extensions after you closed FireFox application.
+Firefox release version will remove the temporary loaded extensions after you closed Firefox application.
 
-Install the developer edition of FireFox instead, it would reserve the temporary loaded extensions.
+Install the developer edition of Firefox instead, it would reserve the temporary loaded extensions.
 
 ### Two functions not working like Chrome
 
-- History (100% not working in FF)
+- History (100% not working in Firefox)
 - Auto send code to the chat after sent on the code editor.
 
 The same reason(root cause):
