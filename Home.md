@@ -7,7 +7,7 @@ Welcome to the LaTeX4TwitchChat wiki!
 - [Dictionary Commands](./Dictionary-Commands)
 - [Search Commands](./Search-Commands)
 
-## Dev Commands
+## Devs
 
 - [Server API](./Server-API)
 - [Server Test Commands](./Server-Test-Commands)
