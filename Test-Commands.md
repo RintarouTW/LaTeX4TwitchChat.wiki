@@ -1,13 +1,22 @@
 
 # Local Test
 
-1. source .evn
+```
+source .env
+npm start
+npm test / node test.js
+```
+1. source .env
 2. npm start
-3.a npm test (tested with mocha)
-3.b node test.js (parallel tests)
+3. npm test (tested with mocha)
+or node test.js (parallel tests)
 
 # Test Server
-
-1. modify server_url of the test.js
-2.a npm test (test with mocha)
-2.b node test.js (parallel tests)
+```
+source .env
+npm test / node test.js
+```
+1. source .env
+2. modify server_url of the test.js
+3. npm test (test with mocha)
+or node test.js (parallel tests)
