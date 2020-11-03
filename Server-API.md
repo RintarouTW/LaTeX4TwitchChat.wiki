@@ -17,7 +17,9 @@
 
 - Translate
 - Code Server
-- Searches (Wiki, Google Image)
+- Searches
+  - Wiki
+  - Google Image
 - Youtube Data API (get video info)
 
 ## Data Models
