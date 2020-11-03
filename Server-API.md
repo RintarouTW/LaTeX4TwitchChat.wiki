@@ -3,7 +3,7 @@
 **Major System**
 
 - Heroku
-- Posgres
+- Postgres
 - Sequelize
 - Node.js
 
