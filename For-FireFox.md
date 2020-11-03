@@ -8,7 +8,7 @@ Firefox release version will remove the temporary loaded extensions after you cl
 
 Install the developer edition of FireFox instead, it would reserve the temporary loaded extensions.
 
-### Issues functions not working like Chrome
+### Two functions not working like Chrome
 
 - History (100% not working in FF)
 - Auto send code to the chat after sent on the code editor.
