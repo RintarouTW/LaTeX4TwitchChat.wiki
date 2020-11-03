@@ -2,9 +2,9 @@
 
 **Major System**
 
-- [Heroku](/@RintarouTW/heroku)
+- Heroku
 - Posgres
-- [Sequelize](/@RintarouTW/Sequelize)
+- Sequelize
 - Node.js
 
 **Packages**
@@ -33,15 +33,17 @@ Code {
 
 ## Error Codes
 
-| Code | Message               |
-|:----:|:--------------------- |
-|  1   | "text is required"    |
-|  2   | "failed to translate" |
-|  3   | "no such hash"        |
-|  4   | "no such code"        |
-|  5   | "code is required"    |
-
-
+| Code | Message                    |
+|:----:|:-------------------------- |
+|  1   | "text is required"         |
+|  2   | "failed to translate"      |
+|  3   | "no such hash"             |
+|  4   | "no such code"             |
+|  5   | "code is required"         |
+|  6   | "videoId is required"      |
+|  7   | "failed to get video info" |
+|  8   | "keyword is required"      |
+|  9   | "failed to get image info" |
 
 ## Translate API
 
