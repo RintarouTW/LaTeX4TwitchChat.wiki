@@ -5,37 +5,37 @@ Hope there's one day move all the functions to extension and the server, not dep
 
 ## Youtube
 
-```bash
+```
 !yt link/videoId
 ```
 play video by link or videoId of Youtube
 
-```bash
+```
 !yt link/videoId start end
 ```
 play the video within the specified range.
 
-```bash
+```
 !yt
 ```
 list all the videos in the play queue.
 
-```bash
+```
 !yt current
 ```
 show the current playing song.
 
-```bash
+```
 !yt next or cut
 ```
 play next song right away.
 
-```bash
+```
 !playlist
 ```
 show current playlist
 
-```bash
+```
 !playlist playlist_link/playlistId
 ```
 set playlist by link or playlistId
