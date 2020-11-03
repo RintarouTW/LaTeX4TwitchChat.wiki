@@ -9,4 +9,5 @@ Welcome to the LaTeX4TwitchChat wiki!
 
 ## Dev Commands
 
+- [Server API](./Server-API)
 - [Server Test Commands](./Server-Test-Commands)
