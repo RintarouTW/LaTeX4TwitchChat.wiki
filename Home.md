@@ -9,6 +9,9 @@ Welcome to the LaTeX4TwitchChat wiki!
 - [Search Commands](./Search-Commands)
 - [Speech Commands](./Speech-Commands)
 
+## For Firefox
+- [For Firefox](./For-Firefox)
+
 ## Devs
 
 - [Server API](./Server-API)
