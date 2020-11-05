@@ -14,4 +14,4 @@ web-ext --api-key=$WEB_EXT_API_KEY --api-secret=$WEB_EXT_API_SECRET
 Generates
 
 - **./.web-extension-id** : the add-on id
-- **./web-ext-artifacts/** : [extension_name].xpi
+- **./web-ext-artifacts/[extension_name].xpi** : the installation file for users.
