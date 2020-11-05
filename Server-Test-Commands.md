@@ -1,5 +1,4 @@
-
-# Local Test
+# Test Local Server
 
 ```bash
 source .env
