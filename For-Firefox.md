@@ -6,6 +6,8 @@ Add-ons > Debug Add-ons > Load Temporary Component > Choose manifest.json
 
 ### Install from File package (.xpi)
 
+[Download .xpi](https://github.com/RintarouTW/LaTeX4TwitchChat/blob/master/web-ext-artifacts/latex_for_twitch_chat_extension-1.0-an%2Bfx.xpi)
+
 Add-ons > Install From File > locate the .xpi file.
 
 ### Known Issues
