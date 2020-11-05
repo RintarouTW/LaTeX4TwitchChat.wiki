@@ -15,3 +15,11 @@ Generates
 
 - **./.web-extension-id** : the add-on id
 - **./web-ext-artifacts/[extension_name].xpi** : the installation file for users.
+
+
+## Chrome
+[TODO]
+
+## Auto Update
+
+**update_url** of manifest.json is required.
