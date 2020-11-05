@@ -1,4 +1,4 @@
-# Web extension signing for Firefox
+## Firefox
 
 1. Install web-ext
 ```
