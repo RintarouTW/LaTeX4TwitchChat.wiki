@@ -21,3 +21,4 @@ Add-ons > Install From File > locate the .xpi file.
 
 Firefox doesn't support paste text to textarea by codes.
 So the message history function(up/down key in the input box) won't work like Chrome.
+But after u sent the code, the '!pre #hash' string is copied to the clipboard, u can still paste them into the input box manually via <kbd>ctrl/cmd</kbd> + <kbd>v</kbd>
