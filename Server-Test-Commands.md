@@ -4,19 +4,19 @@
 ```bash
 source .env
 npm start
-npm test / node test.js
+npm run ltest / npm test (run mocha test)
 ```
-1. source .env
-2. npm start
-3. npm test (tested with mocha)
-or node test.js (parallel tests)
 
-# Test Server
+# Test Remote Server
 ```bash
 source .env
-npm test / node test.js
+npm run rtest
 ```
+
+# General Usages
 1. source .env
-2. modify server_url of the test.js
-3. npm test (test with mocha)
-or node test.js (parallel tests)
+2. nodemon index.js
+3. mocha or parallel tests 
+  - npm test (testing with mocha)
+  - node run ltest (local parallel testing - much faster)
+  - node run rtest (remote parallel testing - much faster)
