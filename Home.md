@@ -13,6 +13,6 @@ Welcome to the LaTeX4TwitchChat wiki!
 - [For Firefox](./For-Firefox)
 
 ## Devs
-
+- [Web extension signing](./Web-extension-singing)
 - [Server API](./Server-API)
 - [Server Test Commands](./Server-Test-Commands)
