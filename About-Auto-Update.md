@@ -6,7 +6,12 @@
 **manifest.json**
 
 ```
-update_url: "https://host/update.xml"
+{
+  "name": "My extension",
+  ...
+  "update_url": "http://myhost.com/mytestextension/updates.xml",
+  ...
+}
 ```
 
 **update.xml** example
