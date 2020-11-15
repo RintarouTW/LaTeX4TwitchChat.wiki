@@ -27,4 +27,46 @@
 
 ## Firefox
 
-[Firefox Auto Update](https://extensionworkshop.com/documentation/publish/self-distribution/)
+[Firefox Auto Update](https://extensionworkshop.com/documentation/manage/updating-your-extension/)
+
+### On AMO
+
+**manifest.json**
+```
+{
+  "addons": {
+    "{abcd1234-1abc-1234-12ab-abcdef123456}": {
+      "updates": [
+        {
+          "version": "0.1",
+          "update_link": "https://example.com/addon-0.1.xpi"
+        },
+        {
+          "version": "0.2",
+          "update_link": "http://example.com/addon-0.2.xpi",
+          "update_hash": "sha256:fe93c2156f05f20621df1723b0f39c8ab28cdbeec342efa95535d3abff932096"
+        },
+        {
+          "version": "0.3",
+          "update_link": "https://example.com/addon-0.3.xpi",
+          "browser_specific_settings": {
+            "gecko": { "strict_min_version": "44" }
+          }
+        }
+      ]
+    }
+  }
+}
+```
+
+### Self Host
+
+**manifest.json**
+```
+"browser_specific_settings": {
+  "gecko": {
+    "update_url": "https://example.com/updates.json"
+  }
+}
+```
+
