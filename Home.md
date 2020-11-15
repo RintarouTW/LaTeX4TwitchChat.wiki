@@ -14,5 +14,6 @@ Welcome to the LaTeX4TwitchChat wiki!
 
 ## Devs
 - [Web extension signing](./Web-extension-signing)
+- [Auto Update](./About-Auto-Update)
 - [Server API](./Server-API)
 - [Server Test Commands](./Server-Test-Commands)
