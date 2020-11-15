@@ -27,4 +27,4 @@
 
 ## Firefox
 
-[Firefox Auto Update]()
+[Firefox Auto Update](https://extensionworkshop.com/documentation/publish/self-distribution/)
