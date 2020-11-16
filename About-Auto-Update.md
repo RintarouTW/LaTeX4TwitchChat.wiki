@@ -1,6 +1,8 @@
 
 ## Chrome
 
+Chrome only support auto update through Chrome Store. (so.. won't support it.)
+
 [Chrome Auto Update](https://developer.chrome.com/apps/autoupdate)
 
 **manifest.json**
@@ -26,6 +28,8 @@
 ```
 
 ## Firefox
+
+Firefox version support auto update now.
 
 [Firefox Auto Update](https://extensionworkshop.com/documentation/manage/updating-your-extension/)
 
